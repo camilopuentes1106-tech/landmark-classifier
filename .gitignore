@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+modify_notebook*.py
+get_classes.py
+test_model*.py
+*.ipynb
